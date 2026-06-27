@@ -7,4 +7,7 @@ public void add()
 {
 }
 
+public void subtraction()
+{
+}
 }
